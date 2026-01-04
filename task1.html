@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Landing Page</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+body{
+    background:#f9fafb;
+    color:#111827;
+}
+header{
+    background:#020617;
+    padding:15px 40px;
+}
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.logo{
+    color:#38bdf8;
+    font-size:24px;
+    font-weight:600;
+}
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+.nav-links li{
+    position:relative;
+}
+.nav-links a{
+    color:#fff;
+    padding:8px 12px;
+    border-radius:6px;
+}
+.nav-links a:hover{
+    background:#1e293b;
+}
+.dropdown-menu{
+    display:none;
+    position:absolute;
+    background:#1e293b;
+    top:35px;
+    left:0;
+    min-width:160px;
+    border-radius:6px;
+}
+.dropdown-menu a{
+    display:block;
+    padding:10px;
+}
+.dropdown:hover .dropdown-menu{
+    display:block;
+}
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(2,6,23,.85),rgba(2,6,23,.85)),
+    url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:#fff;
+    padding:20px;
+}
+.hero h1{
+    font-size:48px;
+    margin-bottom:15px;
+}
+.hero p{
+    max-width:600px;
+    margin:0 auto 25px;
+}
+.btn{
+    background:#38bdf8;
+    color:#020617;
+    padding:12px 32px;
+    border-radius:30px;
+    font-weight:600;
+}
+.btn:hover{
+    background:#0ea5e9;
+}
+.features{
+    padding:60px 40px;
+    text-align:center;
+}
+.features h2{
+    font-size:32px;
+    margin-bottom:40px;
+}
+.feature-boxes{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+.feature{
+    background:#fff;
+    width:300px;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+}
+.feature:hover{
+    transform:translateY(-8px);
+}
+footer{
+    background:#020617;
+    color:#cbd5f5;
+    padding:20px;
+    text-align:center;
+}
+footer a{
+    color:#38bdf8;
+    margin:0 6px;
+}
+@media(max-width:768px){
+    .nav-links{
+        flex-direction:column;
+    }
+    .hero h1{
+        font-size:36px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">MySite</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li class="dropdown">
+                <a href="#">Features ▾</a>
+                <div class="dropdown-menu">
+                    <a href="#">Performance</a>
+                    <a href="#">Security</a>
+                    <a href="#">Flexibility</a>
+                </div>
+            </li>
+            <li class="dropdown">
+                <a href="#">Services ▾</a>
+                <div class="dropdown-menu">
+                    <a href="#">Development</a>
+                    <a href="#">Design</a>
+                    <a href="#">Support</a>
+                </div>
+            </li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Modern Web Solutions</h1>
+        <p>Build fast, responsive and scalable web applications using modern technologies.</p>
+        <a href="#" class="btn">Get Started</a>
+    </div>
+</section>
+
+<section class="features">
+    <h2>Our Features</h2>
+    <div class="feature-boxes">
+        <div class="feature">
+            <h3>Responsive</h3>
+            <p>Optimized layouts for all screen sizes.</p>
+        </div>
+        <div class="feature">
+            <h3>Secure</h3>
+            <p>Best practices for data and application safety.</p>
+        </div>
+        <div class="feature">
+            <h3>Scalable</h3>
+            <p>Designed to grow with your business needs.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 MySite | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+</footer>
+
+</body>
+</html>
